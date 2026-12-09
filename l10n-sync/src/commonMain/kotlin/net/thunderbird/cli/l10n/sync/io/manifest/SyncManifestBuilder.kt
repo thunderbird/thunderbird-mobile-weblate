@@ -13,9 +13,10 @@ object SyncManifestBuilder {
             .forEach { report ->
                 if (report.keyResolutions.isEmpty() && report.path.isBranchOwnedFile()) {
                     report.presentBranches.forEach { branch ->
-                        branchFiles
-                            .getOrPut(branch.value) { linkedMapOf() }
-                            .getOrPut(report.path) { mutableListOf() }
+                        val _ =
+                            branchFiles
+                                .getOrPut(branch.value) { linkedMapOf() }
+                                .getOrPut(report.path) { mutableListOf() }
                     }
                 }
                 report.keyResolutions
