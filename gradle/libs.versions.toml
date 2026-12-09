@@ -9,7 +9,7 @@ testBalloon = "1.0.1-K2.4.0"
 mosaic = "0.18.0"
 ktfmt = "0.27.0"
 kover = "0.9.11"
-detekt = "2.0.0-alpha.6"
+detekt = "2.0.0-alpha.7"
 assertk = "0.28.1"
 clikt = "5.2.1"
 
